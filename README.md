@@ -81,7 +81,7 @@ PhenoCam greenness data and ERA5 reanalysis meteorology are openly available at 
 **Manuscript Fig. 5.** Importance ranking of predictors in the fitted random forest model (`testingImportanceOfTiming.R`) used to predict whether the start-of-senescence inflection occurred. The mean product of temperature (T) and photoperiod (D) the week *after* a date was the most important predictor — evidence for conditions driving senescence rather than a pre-set trigger. Lat and MAT refer to latitude and mean annual temperature, respectively.
 
 ### Creating figures
-* `createManuscriptFiguresFINAL.R` — creates the manuscript figures (further edited outside of R)
+* `createManuscriptFigures.R` — creates the manuscript figures (further edited outside of R)
 * `createCalibrationParameterTable.R` — creates the supplementary table of fitted parameter values for each calibration site
 
 ### Shared helper functions
